@@ -8,3 +8,7 @@ Usage
 - Click "Transcribe" to get the transcript.
 
 Note: The page sends your API key directly to api.openai.com for transcription and does not save the key anywhere.
+
+## License
+
+Audio Transcriber is free software under the [MIT License](LICENSE).
